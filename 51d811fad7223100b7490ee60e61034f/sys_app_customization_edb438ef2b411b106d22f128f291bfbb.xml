@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_customization">
+    <sys_app_customization action="INSERT_OR_UPDATE">
+        <sys_created_by>jain.vaibhav@fujitsu.com</sys_created_by>
+        <sys_created_on>2026-12-15 03:15:16</sys_created_on>
+        <sys_id>edb438ef2b411b106d22f128f291bfbb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jain.vaibhav@fujitsu.com</sys_updated_by>
+        <sys_updated_on>2026-12-15 03:15:16</sys_updated_on>
+        <vendor_app display_value="Customer Service">51d811fad7223100b7490ee60e61034f</vendor_app>
+        <vendor_app_version>29.0.23-rc.1</vendor_app_version>
+        <version>1.0.0</version>
+        <war_version>glide-australia-02-11-2026__patch5cw50-12-04-2026_12-08-2026_1554.zip</war_version>
+    </sys_app_customization>
+</record_update>

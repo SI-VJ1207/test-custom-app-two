@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="INSERT_OR_UPDATE">
+        <operation>read</operation>
+        <source_scope display_value="Customer Service">51d811fad7223100b7490ee60e61034f</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>yash.khandelwal@fujitsu.com</sys_created_by>
+        <sys_created_on>2026-10-07 04:41:19</sys_created_on>
+        <sys_id>8b82351d2bf7c710c408f4f84391bfa7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>sn_gsm_lic_prmt_aircraft_registration</sys_name>
+        <sys_package display_value="Customer Service" source="sn_customerservice">51d811fad7223100b7490ee60e61034f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Customer Service">51d811fad7223100b7490ee60e61034f</sys_scope>
+        <sys_update_name>sys_scope_privilege_8b82351d2bf7c710c408f4f84391bfa7</sys_update_name>
+        <sys_updated_by>yash.khandelwal@fujitsu.com</sys_updated_by>
+        <sys_updated_on>2026-10-07 04:41:26</sys_updated_on>
+        <target_name>sn_gsm_lic_prmt_aircraft_registration</target_name>
+        <target_scope display_value="License and Permit Administration">50f57c9d93d4f950e3e7b0627cba1045</target_scope>
+        <target_type>sys_db_object</target_type>
+    </sys_scope_privilege>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="Customer Service">51d811fad7223100b7490ee60e61034f</claim_owner_scope>
+        <claim_timestamp>1a277b2832b0000001</claim_timestamp>
+        <metadata_update_name>sys_scope_privilege_8b82351d2bf7c710c408f4f84391bfa7</metadata_update_name>
+        <previous_claim_app_version>29.0.23-rc.1</previous_claim_app_version>
+        <previous_claim_name>Customer Service</previous_claim_name>
+        <previous_claim_scope>51d811fad7223100b7490ee60e61034f</previous_claim_scope>
+        <sys_created_by>jain.vaibhav@fujitsu.com</sys_created_by>
+        <sys_created_on>2026-12-15 03:15:17</sys_created_on>
+        <sys_id>71b478ef2b411b106d22f128f291bfb0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jain.vaibhav@fujitsu.com</sys_updated_by>
+        <sys_updated_on>2026-12-15 03:15:17</sys_updated_on>
+    </sys_claim>
+</record_update>
